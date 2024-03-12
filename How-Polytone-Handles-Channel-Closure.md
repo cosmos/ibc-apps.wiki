@@ -1,0 +1,1 @@
+https://github.com/DA0-DA0/polytone/wiki/How-Polytone-Handles-Channel-Closure
